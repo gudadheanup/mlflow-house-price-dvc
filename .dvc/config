@@ -1,0 +1,5 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = s3://mlops-dvc-store-gudadheanup/dvcstore
+    region = ap-south-1
