@@ -1,5 +1,5 @@
 [core]
     remote = storage
 ['remote "storage"']
-    url = s3://mlops-dvc-store-gudadheanup/dvcstore
+    url = s3://mlops-dvc-store-gudadheanushree/dvcstore
     region = ap-south-1
